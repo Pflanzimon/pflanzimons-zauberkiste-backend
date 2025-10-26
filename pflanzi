@@ -1,0 +1,7 @@
+cd backend_host
+git init
+git add .
+git commit -m "Initial backend"
+git branch -M main
+git remote add origin https://github.com/pflanzimon/pflanzimons-zauberkiste-backend.git
+git push -u origin main
